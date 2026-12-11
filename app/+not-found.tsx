@@ -1,12 +1,15 @@
-import { Link } from "expo-router";
+import { Link, Stack } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
 
 export default function NotFoundScreen() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Page not found</Text>
-      <Link href="/">Go home</Link>
-    </View>
+    <>
+      <Stack.Screen options={{ title: "Page not found" }} />
+      <View style={styles.container}>
+        <Text style={styles.title}>Page not found</Text>
+        <Link href="/">Go home</Link>
+      </View>
+    </>
   );
 }
 
